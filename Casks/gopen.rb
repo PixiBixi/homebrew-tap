@@ -6,25 +6,25 @@ cask "gopen" do
     end
   end
 
-  version "1.6.0"
+  version "1.6.1"
 
   on_macos do
     on_arm do
-      sha256 "32a36962f02735a8c077262df165118e4a989422f111042cfbb72d5efb0f0adf"
+      sha256 "56bc2a52d18aba580492f293f639751043bc9a2940405acfbadcef3508610070"
       url "https://github.com/PixiBixi/gopen/releases/download/v#{version}/gopen_#{version}_Darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d0a13456ed2ca8f89478b8b26ec4028ba9e45c8c3064d95d0065ebd531a15cad"
+      sha256 "d34e0cc073951e43d292e55cb669854611fa0024d10501d28dce562a2e5b9164"
       url "https://github.com/PixiBixi/gopen/releases/download/v#{version}/gopen_#{version}_Darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f74822127fa35ec071d8654a3519d8d24ee5dcd264dbed990cec56c85d67cf5a"
+      sha256 "a203c5cab8a8dedf60f62295103e448429ef69db51e4b34ef807ba9d8331bfcc"
       url "https://github.com/PixiBixi/gopen/releases/download/v#{version}/gopen_#{version}_Linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "b851b57d17e6aeb4ee1ae63f08fff66713d8002a9b72bd32d36fe2d81f73ea82"
+      sha256 "35cd567e35b3682907c6a111fc75e5da683934d035206f279350aaa45f4648f6"
       url "https://github.com/PixiBixi/gopen/releases/download/v#{version}/gopen_#{version}_Linux_x86_64.tar.gz"
     end
   end
