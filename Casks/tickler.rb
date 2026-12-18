@@ -1,6 +1,6 @@
 cask "tickler" do
-  version "0.19.0"
-  sha256 "56b9280899843ccb6a068b352e1cc965ace552eead9c1c1b81a99b0dfb78fb20"
+  version "0.20.0"
+  sha256 "6bf59855da02305b6a9fe3c106d17e3bf1986a8f8622f9ee6f4215582972c672"
 
   url "https://github.com/PixiBixi/tickler/releases/download/v#{version}/tickler-#{version}.zip"
   name "Tickler"
